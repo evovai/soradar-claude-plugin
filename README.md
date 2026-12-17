@@ -1,19 +1,17 @@
 # Soradar for Claude
 
-Soradar gives Claude live, public social media data from TikTok, Instagram, RedNote (Xiaohongshu),
-YouTube, LinkedIn, Lemon8, Facebook and X: creator profiles, recent posts, single posts, comments,
-keyword and hashtag search, followers, and engagement stats, all in one shape across platforms.
+Soradar gives Claude social media analytics from live public data across eight platforms: TikTok,
+Instagram, RedNote (Xiaohongshu), YouTube, LinkedIn, Lemon8, Facebook and X. Profiles, recent
+posts, single posts, comments, keyword and hashtag search, followers, and engagement stats come back
+in one shape on every platform, so an account on one can be read the same way as an account on
+another.
 
 This plugin pairs the Soradar connector (the remote MCP server at `https://mcp.soradar.app/mcp`)
-with five skills that teach Claude how to use it well, and four slash commands:
+with three skills that teach Claude how to use it well, and three slash commands:
 
 - **soradar-research**: everyday lookups. Which tool answers which question, paging through long
   lists, re-reading pages already fetched at no cost, and reporting unknown figures as unknown.
-- **vet-creator**: vetting one creator for a brand partnership, from a cost estimate to a scorecard
-  with a Fit, Conditional or Pass verdict, keeping every estimate labelled as one.
-- **find-creators**: turning a brief into a creator search, following it, and asking you to keep or
-  drop the first creators it shows before it scales. Claude never answers that review for you.
-- **comment-insights**: reading the comments under a post, or under a creator's recent posts, and
+- **comment-insights**: reading the comments under a post, or under an account's recent posts, and
   summarising themes, questions, buying intent, complaints and language mix from the returned text
   only, with the sample size stated.
 - **brand-monitoring**: tracking a brand or a competitor across platforms (keyword and hashtag
@@ -25,13 +23,16 @@ with five skills that teach Claude how to use it well, and four slash commands:
 In Claude Code and Cowork, type the command and what it is about. In chat, the same files load as
 skills that Claude applies when the request fits.
 
-- `/soradar:vet [creator] [platform] [quick|deep]`: vet one creator for a brand partnership.
-- `/soradar:find [brief] [platforms]`: find creators for a brief and follow the run.
-- `/soradar:report [creator or brand] [platform] [window]`: a report with dates and sample sizes.
-- `/soradar:compare [first] [second] [platform] [window]`: two or more accounts side by side.
+- `/soradar:analyze [account] [platform] [window]`: how one account performs: cadence, medians,
+  engagement rate, its strongest posts and what they share.
+- `/soradar:compare [first] [second] [platform] [window]`: a brand and its competitors, or any two
+  or more accounts, benchmarked on the same window.
+- `/soradar:monitor [brand] [platforms] [window]`: a brand or a competitor across platforms, from
+  its own posts to what others post about it.
 
-The skills and commands never filter, rank or judge creators by race, ethnicity, skin colour,
-religion, sexual orientation or health, and never guess age or gender from a picture or a name.
+The skills and commands describe accounts and their content. They give no verdict on the person
+behind an account, and never filter, rank or judge anyone by race, ethnicity, skin colour,
+religion, sexual orientation or health, or guess age or gender from a picture or a name.
 
 ## Install
 
@@ -44,12 +45,12 @@ connection on a Soradar page, and no API key is stored in this plugin.
 
 ## What it can do
 
-The connector's tools look up public data (`get_user`, `get_user_posts`, `get_user_tagged_posts`,
+The skills use the connector's lookup tools (`get_user`, `get_user_posts`, `get_user_tagged_posts`,
 `get_user_following`, `get_user_followers`, `get_post`, `get_comments`, `search_posts`,
-`search_users`, `get_hashtag_posts`, `get_creator_stats`, `get_result_set_items`) and run creator
-tasks (`vet_creator`, `find_creators`, `answer_task_pilot`, `get_task_run`, `cancel_task_run`,
-`list_task_runs`, `get_task_data`). Lookups and tasks spend credits from the connected Soradar
-account, and every result states what it used; reading saved results is free.
+`search_users`, `get_hashtag_posts`, `get_creator_stats`, `get_result_set_items`). The connector has
+further tools of its own, described at https://soradar.app/mcp. Lookups spend
+credits from the connected Soradar account, and every result states what it used; reading saved
+results is free.
 
 ## Data and privacy
 

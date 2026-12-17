@@ -41,10 +41,8 @@ audience stay as reported, with their label.
 | Posts about a keyword or hashtag | `search_posts` |
 | Creators by niche, name or brand | `search_users` |
 | The newest posts under one hashtag | `get_hashtag_posts` |
-| How a creator performs over a window: cadence, medians, engagement rate, outliers, sponsored vs organic, risk flags | `get_creator_stats` |
+| How an account performs over a window: cadence, medians, engagement rate, outliers, sponsored vs organic | `get_creator_stats` |
 | Everything already fetched for a paged query, again | `get_result_set_items` (free) |
-| Whether one creator fits a brand partnership | `vet_creator` (see the vet-creator skill) |
-| A shortlist of creators for a brief | `find_creators` (see the find-creators skill) |
 
 Not every tool covers every platform. Each tool's own description lists the platforms, page
 sizes, sort values and regions it supports right now: read it instead of assuming.
@@ -121,7 +119,6 @@ Lookups only read public data and never post anything. Ask the user before:
 
 - a call when the platform or the account is unclear;
 - reading many pages, or raising `posts` far above 20 (each page is charged);
-- `vet_creator` or `find_creators`, which start runs that spend credits (see their skills).
 
 ## When something fails
 
