@@ -1,0 +1,27 @@
+{
+  "name": "soradar",
+  "displayName": "Soradar",
+  "version": "0.1.1",
+  "description": "Live public social media data from TikTok, Instagram, RedNote, YouTube, LinkedIn, Lemon8, Facebook and X, with skills and slash commands that teach Claude to research creators and posts, read comments, monitor a brand, vet a creator for a brand partnership and find creators for a brief.",
+  "author": {
+    "name": "EVOV.AI PTE LTD",
+    "email": "support@soradar.app",
+    "url": "https://soradar.app"
+  },
+  "homepage": "https://soradar.app/mcp",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "creators",
+    "influencer marketing",
+    "TikTok",
+    "Instagram",
+    "RedNote",
+    "YouTube",
+    "analytics"
+  ],
+  "icon": "./assets/icon.png",
+  "supportUrl": "https://soradar.app/mcp#support",
+  "privacyPolicyUrl": "https://soradar.app/privacy",
+  "termsOfServiceUrl": "https://soradar.app/terms"
+}
