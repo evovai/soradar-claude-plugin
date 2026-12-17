@@ -1,10 +1,12 @@
 # Soradar for Claude
 
-Soradar gives Claude social media analytics from live public data across eight platforms: TikTok,
-Instagram, RedNote (Xiaohongshu), YouTube, LinkedIn, Lemon8, Facebook and X. Profiles, recent
-posts, single posts, comments, keyword and hashtag search, followers, and engagement stats come back
-in one shape on every platform, so an account on one can be read the same way as an account on
-another.
+Soradar is social media analytics for marketing teams, inside Claude: how an account performs, how
+a brand compares with its competitors, what people post about a brand, and what the comments under
+its posts say. Every answer comes with its dates and sample sizes.
+
+It reads live public data across eight platforms (TikTok, Instagram, RedNote (Xiaohongshu),
+YouTube, LinkedIn, Lemon8, Facebook and X), in one shape on every platform, so an account on one is
+read the same way as an account on another.
 
 This plugin pairs the Soradar connector (the remote MCP server at `https://mcp.soradar.app/mcp`)
 with three skills that teach Claude how to use it well, and three slash commands:
